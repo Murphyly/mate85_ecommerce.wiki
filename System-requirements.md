@@ -121,6 +121,8 @@ classDiagram
     shopping_session : +int id
 
 ```
+### [Fluxograma de processos](https://drive.google.com/file/d/1neutdlGiIPXPIdRG-Z2eRlxq6NugVNj2/view?usp=sharing)
+
 ### Casos de uso do cliente
 
  ```mermaid
