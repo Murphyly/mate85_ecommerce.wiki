@@ -121,3 +121,39 @@ classDiagram
     shopping_session : +int id
 
 ```
+### Casos de uso do cliente
+
+ ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+    markdown["Customer"]
+    markdown --> register
+    markdown --> login
+    markdown --> render_all_items
+    markdown --> render_items_by_ratings
+    markdown --> render_items_by_categories
+    markdown --> render_item_details
+    markdown --> add_item_in_cart
+    markdown --> render_rate_items
+    markdown --> render_cart
+    markdown --> checkout_cart
+    markdown --> pay_order
+    markdown --> rate_items
+ ```
+### Casos de uso do adm
+
+ ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+    markdown["Manager"]
+    markdown --> login
+    markdown --> create_items
+    markdown --> import_items
+    markdown --> render_inventories
+    markdown --> render_rate_relatories
+    markdown --> render_billing_relatories
+    markdown --> render_rate_items
+    markdown --> export_relatories
+    markdown --> render_customers
+    markdown --> render_orders
+ ```
