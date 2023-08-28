@@ -74,7 +74,9 @@ Administrador: o administrador terá acesso para cadastrar produtos e verificar 
 **Cartão de crédito:** id_user, número do cartão, nome do cartão, cpf do titular, cvv, data de vencimento e um apelido (que por padrão pode ser o nome do banco).
 
 **vendas:** id_venda, id_cliente, status_pagamento, lista de produtos.
- 
+
+### Schema 
+
  ```mermaid
 ---
 title: SCHEMA - E-commerce G3 - MATE85
