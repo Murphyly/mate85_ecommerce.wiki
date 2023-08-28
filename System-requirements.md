@@ -57,12 +57,12 @@ Ao longo deste documento, detalharemos as diferentes áreas de foco, abordando o
 	- Notificações quando o estoque de um produto estiver baixo.
 
 
-### Tipos de acesso:
+### Tipos de acesso
 
 **Usuário:** O usuário terá acesso a lista de produtos para inserir no carrinho de compras e finalizar o pagamento. Após fazer o login, ele poderá filtrar os produtos por categoria, visualizar os detalhes do produto e inserir em seu carrinho de compras.
 Administrador: o administrador terá acesso para cadastrar produtos e verificar a lista de pedidos feitos pelos usuários comuns (independente do status financeiro do pedido).
 
-### Entidades:
+### Entidades
 
 
 **Usuário:** o usuário terá um nome, cpf, telefone, email, endereço (que será dividido em rua, número, cep, bairro, cidade e estado), cartão de crédito (se o usuário quiser cadastrar) que será dividido em número do cartão, validade do cartão, CVV do cartão, CPF do titular do cartão e nome impresso no cartão. Além disso, terá mais uma informação que será o tipo de acesso (user/adm) para definirmos o nível de acesso do mesmo.
