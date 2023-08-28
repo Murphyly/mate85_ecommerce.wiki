@@ -38,4 +38,7 @@ classDiagram
     cart_items : +int id
     cart_items : +String name
 
+    shopping_session <|-- cart_items
+    shopping_session : +int id
+
 ```
