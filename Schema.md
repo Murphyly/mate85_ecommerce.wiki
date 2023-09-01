@@ -5,16 +5,16 @@
 title: SCHEMA - E-commerce G3 - MATE85
 ---
 classDiagram
-    orders <|-- order_details
     orders <|-- order_items
     order_items <|-- products
     orders : +int id
-    class order_details{
-        +int id
-        +int orders_id
-        +int user_id
-        +int total
-    }
+    orders : +int customer_id
+    orders : +int total
+    orders : +int order_number
+    orders : +string delivery_deadline
+    orders : +string delivery_time
+    orders : +int paid
+    orders : +int delivered
     class order_items{
         +int orders_id
         +int product_id
@@ -41,6 +41,7 @@ classDiagram
     products : +String description
     products : +int price
     products : +int product_categories_id
+    products : +int sku
     class product_categories{
         +int product_id
     }
