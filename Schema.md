@@ -9,7 +9,6 @@ classDiagram
     order_items <|-- products
     orders : +int id
     orders : +int customer_id
-    orders : +int order_items_id
     orders : +int total
     orders : +int order_number
     orders : +string delivery_deadline
