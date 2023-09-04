@@ -1,1 +1,1 @@
-![Arquitetura MATE85 - Página 1 (1)](https://github.com/Murphyly/mate85_ecommerce/assets/24719642/9027274e-0318-430b-a7e3-56a3fb5a5e84)
+![Arquitetura MATE85 - Página 1 (2)](https://github.com/Murphyly/mate85_ecommerce/assets/24719642/07154ae9-02d2-4215-a6be-f7eae5ec10ce)
