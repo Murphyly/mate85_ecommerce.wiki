@@ -1,3 +1,1 @@
-[Arquitetura](https://drive.google.com/file/d/1ornMAkb2pJRiOCLxYApk7tEkOdVc5cHT/view?usp=sharing)
-
-![arquitetura](https://ibb.co/d5HWfb8)
+![Arquitetura MATE85 - Página 1](https://github.com/Murphyly/mate85_ecommerce/assets/24719642/6dfb45b3-9e28-46c3-9f49-3f7649afb8fa)
