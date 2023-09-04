@@ -5,51 +5,69 @@
 title: SCHEMA - E-commerce G3 - MATE85
 ---
 classDiagram
-    orders <|-- order_items
-    order_items <|-- products
-    orders : +int id
-    orders : +int customer_id
-    orders : +int total
-    orders : +int order_number
-    orders : +string delivery_deadline
-    orders : +string delivery_time
-    orders : +int paid
-    orders : +int delivered
-    class order_items{
-        +int orders_id
-        +int product_id
-    }
 
-    users <|-- managers
-    users <|-- customers
-    customers <|-- orders
-    users : +int id
-    users : +String name
-    users : +String email
-    users : +String address
-    users : +String cellphone
-    class customers{ 
-        +int user_id
-    }
-    class managers{
-        +int user_id
-    }
+  class orders {
+   +int id
+   +int users_id
+   +int total
+   +int order_number
+   +string status
+   +string delivery_deadline
+   +string delivery_time
+  }
 
-    products <|-- product_categories
-    products : +int id
-    products : +String name
-    products : +String description
-    products : +int price
-    products : +int product_categories_id
-    products : +int sku
-    class product_categories{
-        +int product_id
-    }
+  class order_items {
+      +int orders_id
+      +int products_id
+      +float price
+  }
 
-    cart_items <|-- products
-    cart_items : +int id
+  class users {
+   +int id
+   +string name
+   +string email   }
 
-    shopping_session <|-- cart_items
-    shopping_session : +int id
+  class products {
+   +int id
+   +string name
+   +String description
+   +float price
+   +int product_categories_id
+   +string sku
+  }
+
+  class product_categories{
+      +int id
+      +string name
+  }
+
+  class session {
+   +int id
+   +int users_id
+   +json cart_contents
+   -string session_token
+  }
+
+  class address {
+   +int users_id
+   +int orders_id
+   +string type
+   +string street
+   +string number
+   +string complement
+   +string complement
+   +string neighborhood
+   +string city
+   +string state
+   +string country
+   +string zip_code
+  }
+
+  products --> product_categories
+  order_items --|> orders
+  order_items --> products
+  address --|> users
+  address --|> orders
+  session --|> users
 
 ```
