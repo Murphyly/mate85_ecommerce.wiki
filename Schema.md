@@ -12,8 +12,6 @@ classDiagram
    +int total
    +int order_number
    +string status
-   +string delivery_deadline
-   +string delivery_time
   }
 
   class order_items {
