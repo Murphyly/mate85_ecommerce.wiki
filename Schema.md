@@ -59,6 +59,8 @@ classDiagram
    +string state
    +string country
    +string zip_code
+   +string phone
+   +string phone2
   }
 
   products --> product_categories
