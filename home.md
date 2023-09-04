@@ -1,4 +1,4 @@
-### Artefatos
+> Artefatos
 
 Documentação a respeito do sistema de E-commerce sendo desenvolvido para a disciplina MATE85 - Tópicos em Sistemas de Informação e Web I.
 
