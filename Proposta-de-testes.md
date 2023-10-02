@@ -1,0 +1,49 @@
+# Plano de Testes da Plataforma de E-Commerce
+## SHOPIC
+
+### Objetivo:
+O objetivo deste plano de testes é garantir que a plataforma de e-commerce funcione corretamente, seja fácil de usar, segura e atenda às necessidades dos usuários.
+
+### Escopo:
+Este plano de testes abrangerá os seguintes aspectos da plataforma de e-commerce:
+ 1. Visualização de produtos
+ 2. Fluxo de compra
+ 3. Avaliação de produto
+ 4. Gerenciamento de usuário
+ 5. Gerenciamento de produtos
+
+### Cronograma de Testes:
+Os testes serão conduzidos em várias fases, de acordo com o seguinte cronograma:
+
+1. #### Criação dos Casos de Teste
+Desenvolvimento dos primeiros casos de teste com base nos requisitos iniciais;
+
+2. #### Execução do Testes 
+Durante o início de cada Sprint os casos de testes referentes às funcionalidades desenvolvidas nas Sprints anteriores serão executados de forma manual;
+Durante a Sprint, testes exploratórios devem ser realizados nas funcionalidades em andamento.
+
+3. #### Automação do escopo de regressão e smoke
+Durante as etapas de desenvolvimento, os casos de teste responsáveis pela regressão do sistema devem ser automatizados.
+
+4. #### Smoke
+Antes de cada deploy, um pequeno escopo com os principais testes E2E de cada funcionalidade devem ser executados para garantir que o sistema está estável e preparado para ser atualizado.
+
+5. #### Regressão
+Após cada deploy, o sistema deve ser submetido à regressão, onde os casos de teste fundamentais devem ser executados para garantir a estabilidade da plataforma.
+
+### Critérios de Aceitação:
+Os testes serão considerados bem-sucedidos se a plataforma atender aos seguintes critérios:
+Não devem haver erros críticos nas funcionalidades.
+A plataforma deve ser compatível com os navegadores especificados.
+A usabilidade deve ser avaliada positivamente pelos usuários de teste.
+A regressão dos casos de teste E2E deve ser realizada com sucesso.
+
+### Relatórios de Teste:
+Serão gerados relatórios de testes detalhados após cada fase de testes, documentando os resultados, problemas identificados e ações corretivas necessárias.
+
+### Aprovação e Liberação:
+A plataforma será aprovada para lançamento somente após a conclusão bem-sucedida de todas as fases de teste e a correção de quaisquer problemas identificados.
+
+
+
+
