@@ -1,8 +1,26 @@
-# Plano de Testes da Plataforma de E-Commerce
-## SHOPIC
+# Plano de Testes da Plataforma de E-Commerce - SHOPIC
 
 ### Objetivo:
-O objetivo deste plano de testes é garantir que a plataforma de e-commerce funcione corretamente, seja fácil de usar, segura e atenda às necessidades dos usuários.
+O objetivo deste plano de testes é garantir que a plataforma de e-commerce funcione corretamente, seja fácil de usar, segura e atenda às necessidades dos usuários. Testando os seguintes aspectos do sistema:
+  1. Funcionalidade
+  2. Usabilidade
+  3. Interface
+  4. Compatibilidade
+  5. Performance
+  6. Segurança
+
+### Atores:
+- Criação do plano e casos de teste: Luca Meireles (Equipe de desenvolvimento do SHOPIC)
+- Execução dos casos de teste: André Santos (Equipe de desenvolvimento do SHOPIC) 
+- Acesso não guiado e feedback: Professor Rubisley para venda de camisas do GRUPRO
+
+### Elenco de prováveis ferramentas:
+- [Cypress](https://github.com/vercel/next.js/tree/canary/examples/with-cypress?utm_source=segredo-dev&utm_medium=link&utm_campaign=post&utm_id=post-test-nextjs#nextjs--cypress)
+- [Jest e React Testing Library](https://github.com/vercel/next.js/tree/canary/examples/with-jest?utm_source=segredo-dev&utm_medium=link&utm_campaign=post&utm_id=post-test-nextjs)
+- [Apache JMeter](https://jmeter.apache.org/)
+- [BitBar](https://smartbear.com/product/bitbar/browser-testing/?utm_medium=paid_listing&utm_source=sth&utm_campaign=web-application-testing)
+- [LoadNinja](https://loadninja.com/free-trial/?utm_medium=paid_listing&utm_source=sth&utm_campaign=web-app-testing)
+-  
 
 ### Escopo:
 Este plano de testes abrangerá os seguintes aspectos da plataforma de e-commerce:
