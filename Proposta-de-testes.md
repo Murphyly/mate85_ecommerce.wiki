@@ -2,7 +2,7 @@
 
 [Casos de Teste Básicos](https://github.com/Murphyly/mate85_ecommerce/wiki/Casos-de-teste)
 
-### Objetivo:
+### :pushpin: Objetivo:
 O objetivo deste plano de testes é garantir que a plataforma de e-commerce funcione corretamente, seja fácil de usar, segura e atenda às necessidades dos usuários. Testando os seguintes aspectos do sistema:
   1. Funcionalidade
   2. Usabilidade
@@ -11,12 +11,12 @@ O objetivo deste plano de testes é garantir que a plataforma de e-commerce func
   5. Performance
   6. Segurança
 
-### Atores:
+### :raising_hand: Atores:
 - Criação do plano e casos de teste: Luca Meireles (Equipe de desenvolvimento do SHOPIC)
 - Execução dos casos de teste: André Santos (Equipe de desenvolvimento do SHOPIC) 
 - Acesso não guiado e feedback: Professor Rubisley para venda de camisas do GRUPRO
 
-### Elenco de prováveis ferramentas:
+### :bookmark_tabs: Elenco de prováveis ferramentas:
 - Interface, Usabilidade e Acessibilidade
   - [IEEE Virtual Lab](https://brand-experience.ieee.org/resources/virtual-ux-lab/)
 - Teste Unitário e Funcionalidades
@@ -30,7 +30,7 @@ O objetivo deste plano de testes é garantir que a plataforma de e-commerce func
 
 
 
-### Escopo:
+### :page_with_curl: Escopo:
 Este plano de testes abrangerá os seguintes aspectos da plataforma de e-commerce:
  1. Visualização de produtos
  2. Fluxo de compra
@@ -57,17 +57,17 @@ Antes de cada deploy, um pequeno escopo com os principais testes E2E de cada fun
 5. #### Regressão
 Após cada deploy, o sistema deve ser submetido à regressão, onde os casos de teste fundamentais devem ser executados para garantir a estabilidade da plataforma.
 
-### Critérios de Aceitação:
+### :white_check_mark: Critérios de Aceitação:
 Os testes serão considerados bem-sucedidos se a plataforma atender aos seguintes critérios:
 Não devem haver erros críticos nas funcionalidades.
 A plataforma deve ser compatível com os navegadores especificados.
 A usabilidade deve ser avaliada positivamente pelos usuários de teste.
 A regressão dos casos de teste E2E deve ser realizada com sucesso.
 
-### Relatórios de Teste:
+### :chart_with_downwards_trend: Relatórios de Teste:
 Serão gerados relatórios de testes detalhados após cada fase de testes, documentando os resultados, problemas identificados e ações corretivas necessárias.
 
-### Aprovação e Liberação:
+### :checkered_flag: Aprovação e Liberação:
 A plataforma será aprovada para lançamento somente após a conclusão bem-sucedida de todas as fases de teste e a correção de quaisquer problemas identificados.
 
 
