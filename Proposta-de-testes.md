@@ -8,7 +8,7 @@ O objetivo deste plano de testes é garantir que a plataforma de e-commerce func
   2. Usabilidade
   3. Interface
   4. Compatibilidade
-  5. Performance
+  5. Performance*
 
 ### :raising_hand: Atores:
 - Criação do plano e casos de teste: Luca Meireles (Equipe de desenvolvimento do SHOPIC)
