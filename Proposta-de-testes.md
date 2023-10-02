@@ -1,5 +1,7 @@
 # Plano de Testes da Plataforma de E-Commerce - SHOPIC
 
+[Casos de Teste Básicos](https://github.com/Murphyly/mate85_ecommerce/wiki/Casos-de-teste)
+
 ### Objetivo:
 O objetivo deste plano de testes é garantir que a plataforma de e-commerce funcione corretamente, seja fácil de usar, segura e atenda às necessidades dos usuários. Testando os seguintes aspectos do sistema:
   1. Funcionalidade
