@@ -10,4 +10,8 @@ Documentação a respeito do sistema de E-commerce sendo desenvolvido para a dis
 
 [Requisitos do Sistema](https://github.com/Murphyly/mate85_ecommerce/wiki/System-requirements)
 
+[Casos de Teste Básicos](https://github.com/Murphyly/mate85_ecommerce/wiki/Casos-de-teste)
+
+[Proposta de testes](https://github.com/Murphyly/mate85_ecommerce/wiki/Proposta-de-testes)
+
 [Versáo temporária](https://mate85-ecommerce-al48yqkxf-shirkit.vercel.app/product)
