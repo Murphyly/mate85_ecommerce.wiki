@@ -24,6 +24,7 @@ O objetivo deste plano de testes é garantir que a plataforma de e-commerce func
    - [LoadNinja](https://loadninja.com/free-trial/?utm_medium=paid_listing&utm_source=sth&utm_campaign=web-app-testing)
 - Perfomance
    - [Apache JMeter](https://jmeter.apache.org/)
+   - K6
 - Compatibilidade
    - [BitBar](https://smartbear.com/product/bitbar/browser-testing/?utm_medium=paid_listing&utm_source=sth&utm_campaign=web-application-testing)
 - Automação E2E
