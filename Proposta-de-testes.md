@@ -17,7 +17,7 @@ O objetivo deste plano de testes é garantir que a plataforma de e-commerce func
 ### Elenco de prováveis ferramentas:
 - Interface, Usabilidade e Acessibilidade
   - [IEEE Virtual Lab](https://brand-experience.ieee.org/resources/virtual-ux-lab/)
-- Build e Funcionalidades
+- Teste Unitário e Funcionalidades
    - [Cypress](https://github.com/vercel/next.js/tree/canary/examples/with-cypress?utm_source=segredo-dev&utm_medium=link&utm_campaign=post&utm_id=post-test-nextjs#nextjs--cypress)
    - [Jest e React Testing Library](https://github.com/vercel/next.js/tree/canary/examples/with-jest?utm_source=segredo-dev&utm_medium=link&utm_campaign=post&utm_id=post-test-nextjs)
    - [LoadNinja](https://loadninja.com/free-trial/?utm_medium=paid_listing&utm_source=sth&utm_campaign=web-app-testing)
