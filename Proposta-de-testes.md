@@ -38,7 +38,7 @@ Este plano de testes abrangerá os seguintes aspectos da plataforma de e-commerc
  4. Gerenciamento de usuário
  5. Gerenciamento de produtos
 
-### Cronograma de Testes:
+### :calendar: Cronograma de Testes:
 Os testes serão conduzidos em várias fases, de acordo com o seguinte cronograma:
 
 1. #### Criação dos Casos de Teste
