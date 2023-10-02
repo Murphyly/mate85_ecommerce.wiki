@@ -53,7 +53,7 @@ Durante a Sprint, testes exploratórios devem ser realizados nas funcionalidades
 Durante as etapas de desenvolvimento, os casos de teste responsáveis pela regressão do sistema devem ser automatizados.
 
 4. #### Smoke
-Antes de cada deploy, um pequeno escopo com os principais testes E2E de cada funcionalidade devem ser executados para garantir que o sistema está estável e preparado para ser atualizado.
+Antes de cada deploy, um pequeno escopo com os principais testes de integração de cada funcionalidade devem ser executados para garantir que o sistema está estável e preparado para ser atualizado.
 
 5. #### Regressão
 Após cada deploy, o sistema deve ser submetido à regressão, onde os casos de teste fundamentais devem ser executados para garantir a estabilidade da plataforma.
