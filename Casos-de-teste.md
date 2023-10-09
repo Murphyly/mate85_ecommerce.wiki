@@ -2,7 +2,7 @@ V1 - 02/10/23 - Especificar etapas, fluxo de eventos, cenários e casos de teste
 Autores: Equipe de desenvolvimento
 
 > ## Fluxo básico cliente - Rota /website: 
-FBC1 - O usuário abre a página do sistema e rola pela lista de produtos
+FBC1 - O usuário abre a página do sistema e rola pela lista de produtos <br/>
 	Dado que o usuário está na página inicial
 	Então deve visualizar a listagem de produtos
 
