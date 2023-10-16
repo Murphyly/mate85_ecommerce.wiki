@@ -1,8 +1,9 @@
 > Descrição das Correções:
 
-1. Catálogos de produtos (Sem alterações de requisitos)
+1. Catálogos de produtos:
+    - (Sem alterações de requisitos)
 
-2. Categorias e Filtros
+2. Categorias e Filtros:
     - Mudanças:
         - Organização das camisas em categorias gerais cadastradas
         - Opção de filtrar camisas por Preço e Tamanho apenas
@@ -23,38 +24,41 @@
     - Impacto no sistema geral:
         - Todas as telas dependentes de produto precisaram aguardar uma milestone para o refatoramento de produto.
 
-4. Checkout
-       - Mudanças:
-           - Retirada dos métodos de pagamento integrados à soluções como PayPal, apenas será gerado um código para pagamento via pix.
-       - Justificativa:
-           - O cliente (Fred Durão) informou não ser o nosso intuito de desenvolvimento.
-       - Impactos nas funcionalidades:
-           - Menos complexidade e um serviço a menos na arquitetura do sistema.
-       - Impacto no sistema geral:
-           - Não haverá uma tabela relacionada à pagamento e menos preocupação com a segurança de informações dos usuários.
+4. Checkout:
+    - Mudanças:
+        - Retirada dos métodos de pagamento integrados à soluções como PayPal, apenas será gerado um código para pagamento via pix.
+    - Justificativa:
+        - O cliente (Fred Durão) informou não ser o nosso intuito de desenvolvimento.
+    - Impactos nas funcionalidades:
+        - Menos complexidade e um serviço a menos na arquitetura do sistema.
+    - Impacto no sistema geral:
+        - Não haverá uma tabela relacionada à pagamento e menos preocupação com a segurança de informações dos usuários.
 
-5. Gerenciamento de contas (sem alterações de requisito)
+5. Gerenciamento de contas:
+    - (sem alterações de requisito)
 
-6. Sistema de avaliação (sem alterações de requisito)
+6. Sistema de avaliação:
+    - (sem alterações de requisito)
 
-7. Promoções e descontos
+7. Promoções e descontos:
    - Esse requisito foi movido para um TODO de uma versão futura
 
-8 - Integração com redes sociais
+8. Integração com redes sociais:
     - Esse requisito foi movido para um TODO de uma versão futura
 
-9 - Responsividade e Design Atraente (sem alterações de requisito)
+9. Responsividade e Design Atraente:
+    - (sem alterações de requisito)
 
-10 - Gestão de Estoque
-        - Mudanças:
-           - Controle de estoque pelo produto item, cada tamanho item terá uma quantidade diferente que terá como primaryKey o sku definido pelo administrador.
-       - Justificativa:
-           - Foi a forma mais viável que facilitou o desenvolvimento pela equipe de acordo a tecnologia escolhida
-       - Impactos nas funcionalidades:
-           - O ID de productItem é o SKU
-       - Impacto no sistema geral:
-           - Afeta o sistema todo por se tratar da tabela principal, produto.
+10. Gestão de Estoque:
+    - Mudanças:
+        - Controle de estoque pelo produto item, cada tamanho item terá uma quantidade diferente que terá como primaryKey o sku definido pelo administrador.
+    - Justificativa:
+        - Foi a forma mais viável que facilitou o desenvolvimento pela equipe de acordo a tecnologia escolhida
+    - Impactos nas funcionalidades:
+        - O ID de productItem é o SKU
+    - Impacto no sistema geral:
+        - Afeta o sistema todo por se tratar da tabela principal, produto.
 
 11. Configuração
-   - Inclusão de novo requisito que permitirá o administrador configurar informações do site.
-   - Visualiza ou não preço no card de produtos poderá ser alterado.
+    - Inclusão de novo requisito que permitirá o administrador configurar informações do site.
+    - Visualiza ou não preço no card de produtos poderá ser alterado.
