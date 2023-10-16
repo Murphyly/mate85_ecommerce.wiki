@@ -1,11 +1,14 @@
 > Descrição das Correções:
 
-- Apresente detalhadamente cada correção, adição ou modificação nos requisitos. Para cada item, inclua o seguinte:
-- Número de identificação da correção (se aplicável).
-- Descrição clara e precisa da alteração.
-- Justificativa para a mudança.
-- Impacto nas funcionalidades ou no sistema como um todo.
-- Referência aos requisitos originais que estão sendo alterados, se possível.
+1. Catálogos de produtos (Sem alterações de requisitos)
+
+2. Categorias e Filtros
+    - Mudanças:
+        - Organização das camisas em categorias gerais cadastradas
+        - Opção de filtrar camisas por Preço e Tamanho apenas
+    - Justificativa:
+    - Impactos nas funcionalidades:
+    - Impacto no sistema geral:
 
 > Requisitos Afetados:
 
