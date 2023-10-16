@@ -13,10 +13,12 @@
     - Impacto no sistema geral:
         - Inicialmente teremos menos recursos de filtragem, mas será implementado de forma a suportar correções e adições futuras
 
-> Requisitos Afetados:
-
-- Liste todos os requisitos do sistema que são afetados pelas correções ou modificações. Certifique-se de identificar claramente cada requisito, usando números ou identificadores exclusivos.
-
-> Plano de Implementação:
-
-- Descreva como as correções ou modificações serão implementadas no sistema. Isso pode incluir detalhes sobre o cronograma, as equipes responsáveis e os procedimentos de teste.
+3. Carrinho de Compras:
+    - Mudanças:
+        - Adição de produto item com variações de tamanho e valores variáveis a cada item.
+    - Justificativa:
+        - Apesar de aumentar a complexidade, a equipe considerou um artefato importante para as características de um e-commerce
+    - Impactos nas funcionalidades:
+        - Com a adição de uma tabela productItem, houve aumento da complexidade considerando que iremos realizar join a cada visualização de produto, porém como o nextJs permite cacheamento facilitado, não é um custo que irá afetar a performance do sistema.
+    - Impacto no sistema geral:
+        - Todas as telas dependentes de produto precisaram aguardar uma milestone para o refatoramento de produto.
