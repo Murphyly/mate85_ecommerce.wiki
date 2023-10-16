@@ -24,14 +24,14 @@
         - Todas as telas dependentes de produto precisaram aguardar uma milestone para o refatoramento de produto.
 
 4. Checkout
-    - Mudanças:
-        - Retirada dos métodos de pagamento integrados à soluções como PayPal, apenas será gerado um código para pagamento via pix.
-    - Justificativa:
-        - O cliente (Fred Durão) informou não ser o nosso intuito de desenvolvimento.
-    - Impactos nas funcionalidades:
-        - Menos complexidade e um serviço a menos na arquitetura do sistema.
-    - Impacto no sistema geral:
-        - Não haverá uma tabela relacionada à pagamento e menos preocupação com a segurança de informações dos usuários.
+       - Mudanças:
+           - Retirada dos métodos de pagamento integrados à soluções como PayPal, apenas será gerado um código para pagamento via pix.
+       - Justificativa:
+           - O cliente (Fred Durão) informou não ser o nosso intuito de desenvolvimento.
+       - Impactos nas funcionalidades:
+           - Menos complexidade e um serviço a menos na arquitetura do sistema.
+       - Impacto no sistema geral:
+           - Não haverá uma tabela relacionada à pagamento e menos preocupação com a segurança de informações dos usuários.
 
 5. Gerenciamento de contas (sem alterações de requisito)
 
@@ -46,14 +46,14 @@
 9 - Responsividade e Design Atraente (sem alterações de requisito)
 
 10 - Gestão de Estoque
-    - Mudanças:
-        - Controle de estoque pelo produto item, cada tamanho item terá uma quantidade diferente que terá como primaryKey o sku definido pelo administrador.
-    - Justificativa:
-        - Foi a forma mais viável que facilitou o desenvolvimento pela equipe de acordo a tecnologia escolhida
-    - Impactos nas funcionalidades:
-        - O ID de productItem é o SKU
-    - Impacto no sistema geral:
-        - Afeta o sistema todo por se tratar da tabela principal, produto.
+        - Mudanças:
+           - Controle de estoque pelo produto item, cada tamanho item terá uma quantidade diferente que terá como primaryKey o sku definido pelo administrador.
+       - Justificativa:
+           - Foi a forma mais viável que facilitou o desenvolvimento pela equipe de acordo a tecnologia escolhida
+       - Impactos nas funcionalidades:
+           - O ID de productItem é o SKU
+       - Impacto no sistema geral:
+           - Afeta o sistema todo por se tratar da tabela principal, produto.
 
 11. Configuração
    - Inclusão de novo requisito que permitirá o administrador configurar informações do site.
