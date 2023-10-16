@@ -7,8 +7,11 @@
         - Organização das camisas em categorias gerais cadastradas
         - Opção de filtrar camisas por Preço e Tamanho apenas
     - Justificativa:
+        - Conseguir entregar um sistema com um fluxo de informação estável e funcional. No futuro poderemos rever essa adição de maior complexidade.
     - Impactos nas funcionalidades:
+        - Conseguiremos um desenvolvimento mais rápido e fácil de ser conectado com os outros componentes do sistema
     - Impacto no sistema geral:
+        - Inicialmente teremos menos recursos de filtragem, mas será implementado de forma a suportar correções e adições futuras
 
 > Requisitos Afetados:
 
