@@ -35,13 +35,15 @@
 
 5. Gerenciamento de contas (sem alterações de requisito)
 
+6. Sistema de avaliação (sem alterações de requisito)
+
 7. Promoções e descontos
    - Esse requisito foi movido para um TODO de uma versão futura
 
-6. Sistema de avaliação (sem alterações de requisito)
-
 8 - Integração com redes sociais
     - Esse requisito foi movido para um TODO de uma versão futura
+
+9 - Responsividade e Design Atraente (sem alterações de requisito)
 
 10 - Gestão de Estoque
     - Mudanças:
