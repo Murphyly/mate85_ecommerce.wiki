@@ -18,7 +18,7 @@ O administrador pode cadastrar ou elevar o nível de acesso de usuário que se c
 # Treinamento
 - Documentação de como acessar o sistema e realizar o gerenciamento.
 
-#Monitoramento
+# Monitoramento
 - Detectar fluxogramas incoerentes
 - Detectar erros de lógica
 - Detectar erros nos diversos casos de uso
