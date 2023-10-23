@@ -1,6 +1,11 @@
 # Ambiente de implantação
 Um ou mais administradores irão a partir do dashboard admin realiza o uso dos módulos do sistema.
 
+# Treinamento
+- Documentação de como acessar o sistema e realizar o gerenciamento.
+
+# Execução
+
 ### Módulo de usuários
 O administrador pode cadastrar ou elevar o nível de acesso de usuário que se cadastrou para acessar o dashboard
 
@@ -14,9 +19,6 @@ O administrador pode cadastrar ou elevar o nível de acesso de usuário que se c
 
 ### Módulo de pedidos
 - Controle de pedidos realizados
-
-# Treinamento
-- Documentação de como acessar o sistema e realizar o gerenciamento.
 
 # Monitoramento
 - Detectar fluxogramas incoerentes
