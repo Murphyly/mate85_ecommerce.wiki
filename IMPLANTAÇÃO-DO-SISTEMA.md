@@ -1,0 +1,24 @@
+# Ambiente de implantação
+Um ou mais administradores irão a partir do dashboard admin realiza o uso dos módulos do sistema.
+
+### Módulo de usuários
+O administrador pode cadastrar ou elevar o nível de acesso de usuário que se cadastrou para acessar o dashboard
+
+### Módulo de produtos
+- Cadastro de produtos
+- Cadastro de sub itens de produto
+- Controle do estoque de produtos
+
+### Módulo de categorias 
+- Cadastro de categorias
+
+### Módulo de pedidos
+- Controle de pedidos realizados
+
+# Treinamento
+- Documentação de como acessar o sistema e realizar o gerenciamento.
+
+#Monitoramento
+- Detectar fluxogramas incoerentes
+- Detectar erros de lógica
+- Detectar erros nos diversos casos de uso
