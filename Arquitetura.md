@@ -2,4 +2,4 @@
 
 # ARQUITETURA V2
 
-![Arquitetura MATE85 - Página 1 (4)](https://github.com/Murphyly/mate85_ecommerce/assets/24719642/fac5fe36-d6a6-43aa-8295-038eb87dfbbc)
+![Arquitetura MATE85 - Página 1](https://github.com/Murphyly/mate85_ecommerce/assets/829823/5ba40bf1-8016-44f4-be88-21bf4b826b7b)
