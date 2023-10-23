@@ -2,9 +2,14 @@
 Um ou mais administradores irão a partir do dashboard admin realiza o uso dos módulos do sistema.
 
 ### Planejamento
-![implant](https://github.com/Murphyly/mate85_ecommerce/assets/24719642/3a0fcdc9-bc41-4e24-a940-d0ef92df52a5)
-Imagem de Saul Beltrame Derner Silva - PROCESSO DE IMPLANTAÇÃO DE SOFTWARE DE UMA EMPRESA NO MUNI-
-CÍPIO CATARINENSE DE TUBARÃO 1
+- Conferência dos requisitos implementados
+- Testes
+- IHC com administrador teste
+- IHC com usuários clientes teste
+- Correção de IHC
+- Treinamento
+- Execução
+- Monitoramento
 
 ### Treinamento
 - Documentação de como acessar o sistema e realizar o gerenciamento.
