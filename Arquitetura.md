@@ -1,5 +1,4 @@
-![Arquitetura MATE85 - Página 1-2](https://github.com/Murphyly/mate85_ecommerce/assets/829823/d384b164-bae7-403d-87be-bd20c83d557b)
-
+![Arquitetura MATE85 - Página 1-2](https://github.com/Murphyly/mate85_ecommerce/assets/829823/d416e709-1fdc-4144-89ea-84f61883912d)
 
 # PRIMEIRA VERSÃO DA ARQUITETURA
 
